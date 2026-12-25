@@ -1,0 +1,10 @@
+{
+  "tasks": 200,
+  "generations": 800,
+  "mixed_tasks": 118,
+  "all_correct_tasks": 12,
+  "all_wrong_tasks": 70,
+  "pairs": 150,
+  "rejected_without_answer": 37,
+  "minutes": 7.8
+}

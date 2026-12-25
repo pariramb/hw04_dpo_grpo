@@ -1,0 +1,10 @@
+# Python 3.11+. В Colab torch уже стоит, строка ниже действует только на Mac.
+torch==2.16.0; platform_system == "Darwin"
+transformers==5.27.0
+trl==1.19.0
+peft==0.22.0
+accelerate==1.16.0
+datasets==5.2.0
+matplotlib==3.11.2
+# быстрые ядра Gated DeltaNet, только для CUDA
+fla-core==0.6.1; platform_system == "Linux"
